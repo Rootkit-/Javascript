@@ -1,4 +1,4 @@
-const __vite__mapDeps = (i, m=__vite__mapDeps, d=(m.f || (m.f = ["./Dw05phPu.js", "./index.ih_jUn_h.css", "./DkuSwrft.js", "./DlDN5mEE.js", "./CLdXY0rA.js", "./BEBI0Sks.js", "https://pmvhaven.com/_nuxt/create.BmYaA8mZ.css", "./CIb46Sqk.js", "./D2n-f63N.js", "./C8AcHSZZ.js", "https://pmvhaven.com/_nuxt/analytics.BSysRUtx.css", "./BmSGmnPZ.js", "./DLsspTyV.js", "./DKnxNRGR.js", "https://pmvhaven.com/_nuxt/MultiCreatorInput.Bft534Kf.css", "./BCfxhwV_.js", "./Dvw-t28A.js", "./FejqsyP9.js", "https://pmvhaven.com/_nuxt/edit.Gvgxafzx.css", "./CH0K0xeJ.js", "https://pmvhaven.com/_nuxt/history.BY6J76il.css", "./DuofvGJH.js", "./_id_.wyGSP0PJ.css", "./BWg14pMZ.js", "./_id_.BFpw_Nij.css", "./XS80kHeI.js", "./CU_3AZNG.js", "./C-BWbHgg.js", "https://pmvhaven.com/_nuxt/VideoRatingBadge.CqWbJCgr.css", "./VideoCard._wDx5KVw.css", "./_slug_.C8NpmhZh.css", "./OJNNmg5T.js", "./DZ1eTkoV.js", "https://pmvhaven.com/_nuxt/HLSVideoPlayer.xFAPNlhd.css", "./BqdDjHdz.js", "./DHkBp_OO.js", "./_id_.BprOYOjT.css", "./DoyKyROK.js", "./CauEk-Wq.js", "https://pmvhaven.com/_nuxt/PostItem.qr4ufqqt.css", "./Bj_HM1r5.js", "./DhGMfXfx.js", "./_username_.DWeDSRxI.css", "./C49-tHeH.js", "./_id_.DNqRU99x.css", "./DS2kn1SL.js", "./_id_.CNYd4IWE.css", "./BFRhxPft.js", "./DHbKmVC3.js", "https://pmvhaven.com/_nuxt/VideoPlayerBanner.Wpyd6Ue8.css", "./eiKpq-Iz.js", "https://pmvhaven.com/_nuxt/ModerationAgeVerificationModal.DnU3b0fy.css", "./C4FAPKD-.js", "https://pmvhaven.com/_nuxt/TagAutocompleteInput.CMobRNpj.css", "./CgF-ZXfB.js", "./DQm1AS7o.js", "https://pmvhaven.com/_nuxt/MusicInput.CHkmXpSH.css", "https://pmvhaven.com/_nuxt/index.Kaam47Kn.css", "./KlQsHmfM.js", "https://pmvhaven.com/_nuxt/index.BgUmMbjM.css", "./C_9i9xqh.js", "./DFSCKwRo.js", "./_room_.NMihyCka.css", "./B72mFcS2.js", "./access-denied.DwAWU5K8.css", "./BS5t0RLa.js", "./DkyKMGuu.js", "https://pmvhaven.com/_nuxt/achievements.BDD4QrTn.css", "./C4_eC3La.js", "./age-check.BCAYkJMP.css", "./CiUdfGTW.js", "./all-videos.C40q-m8D.css", "./B4XpMgj9.js", "./api-keys.CpBDmlYk.css", "./BRmlm_H1.js", "./xkNxtF-V.js", "https://pmvhaven.com/_nuxt/NativeAdCard.E0dLSoTD.css", "./CLBfSGN0.js", "https://pmvhaven.com/_nuxt/InlineScrollBanner.q5q0migN.css", "./D0Pa33xr.js", "./D1bRQpS2.js", "https://pmvhaven.com/_nuxt/InfiniteScrollMemoryNotification.gOryHQch.css", "./Li-fbdgQ.js", "https://pmvhaven.com/_nuxt/FilteredContentBanner.CyCU6AMT.css", "https://pmvhaven.com/_nuxt/browse.DbUJjvil.css", "./B3LmaqfN.js", "https://pmvhaven.com/_nuxt/changelog.CCiv93WX.css", "./CyA_b_u5.js", "https://pmvhaven.com/_nuxt/community.DnCKvMTh.css", "./CVJEYEC9.js", "https://pmvhaven.com/_nuxt/discover.Bw9B827f.css", "./DGvtwmMn.js", "https://pmvhaven.com/_nuxt/index.fCWyfE5i.css", "./DM5kFpjf.js", "https://pmvhaven.com/_nuxt/index.DNWPX7r9.css", "./BNiMZ0m1.js", "https://pmvhaven.com/_nuxt/faq.sSSQ8yQp.css", "./Bhe-kxI4.js", "./feature-requests.BN1Iw07n.css", "./DMCcC0Iz.js", "./DsW5C1El.js", "https://pmvhaven.com/_nuxt/index.BGODSI9I.css", "./B-78B7sH.js", "./known-issues.qUB2J9X9.css", "./CwcS_jxH.js", "./D3jl6noS.js", "https://pmvhaven.com/_nuxt/RankBadge.Rmw8r5ld.css", "./Dwdt9_52.js", "./live.B8F0XS6-.css", "./BKqNolqN.js", "./login.D68cEE6_.css", "./D2WZS6OM.js", "https://pmvhaven.com/_nuxt/moderation.D9wrntH4.css", "./Do0F0PjD.js", "./advertising.EaY_dZeI.css", "./D0ExR8mg.js", "./CJ3G7kqC.js", "https://pmvhaven.com/_nuxt/ModerationReportVideoReview.B1JEnSbN.css", "./age-verification.B7Bi4iB1.css", "./GyNhP5Wa.js", "https://pmvhaven.com/_nuxt/analytics.BoL00xIr.css", "./BJx4BYIH.js", "https://pmvhaven.com/_nuxt/announcements.BxrLIs3Y.css", "./BCZu_CY-.js", "./api-security.BfAKgQ4Z.css", "./D7Sghuib.js", "https://pmvhaven.com/_nuxt/applications.CidWQc3d.css", "./DJSpiAzs.js", "./banned-entities.Cbb0tbt1.css", "./Tl3h9wEi.js", "./bug-fixes.BsFzN1qR.css", "./ibV8gfTk.js", "https://pmvhaven.com/_nuxt/comments.FhFLs311.css", "./Dhyt3uVQ.js", "./BblT-5kR.js", "https://pmvhaven.com/_nuxt/ModerationAgeEstimationModal.sEdijnSf.css", "https://pmvhaven.com/_nuxt/csam.B11Dc7H8.css", "./DzLWdetA.js", "https://pmvhaven.com/_nuxt/emails.DTmelbq8.css", "./C3HF895N.js", "./messages.CKWKn-6e.css", "./au2K_LiG.js", "./queue.DNY2Ji-L.css", "./BJhQWpY8.js", "./reports.Cr-xdXI1.css", "./C_uvZjUA.js", "https://pmvhaven.com/_nuxt/research.DsMJAcYP.css", "./ZR84TOFI.js", "https://pmvhaven.com/_nuxt/tickets.Cu3UBbGD.css", "./BvO-veCZ.js", "https://pmvhaven.com/_nuxt/users.z0xMpybl.css", "./BAWLd11M.js", "https://pmvhaven.com/_nuxt/index.BDu1XR2q.css", "./BUmHS4ZA.js", "./moderator-application.ClWIsp5o.css", "./B_AYaAqB.js", "https://pmvhaven.com/_nuxt/notifications.tn0RQdqM.css", "./C-ddDjh1.js", "./DbexzNZn.js", "https://pmvhaven.com/_nuxt/PlaylistCard.x6yxLjTD.css", "https://pmvhaven.com/_nuxt/index.Dy7FtjHe.css", "./DOgeP2wz.js", "./pmv-tok.0iy3DNGh.css", "./DrtEn4A7.js", "https://pmvhaven.com/_nuxt/popular.B5hQ0XWs.css", "./RSVZJm-J.js", "https://pmvhaven.com/_nuxt/privacy.DkSY7pyn.css", "./Cik48DU1.js", "https://pmvhaven.com/_nuxt/index.DUwZLZgr.css", "./C7Q3ng8R.js", "./BVvgeqgU.js", "https://pmvhaven.com/_nuxt/register.nXfDDFyz.css", "./BpYriFEJ.js", "https://pmvhaven.com/_nuxt/rules.BCBH9ALb.css", "./Dr-FqwAU.js", "./DRCfzq-g.js", "https://pmvhaven.com/_nuxt/ViewsSlider.COS1TDiQ.css", "./search.b4t-WFtc.css", "./CtJ_NhuT.js", "https://pmvhaven.com/_nuxt/settings.BkM1cbfN.css", "./D-eqOHJs.js", "./stream-original-backup.DFPdqAt4.css", "./BmgjUDef.js", "./stream-test.C8BjjPei.css", "./CJLimU10.js", "./support.C-wf6pJh.css", "./C13mHxTa.js", "./CXD99RZD.js", "https://pmvhaven.com/_nuxt/terms.BTWrBRoy.css", "./B-izWu6m.js", "https://pmvhaven.com/_nuxt/index.CAvUuG17.css", "./B_gXkfSu.js", "https://pmvhaven.com/_nuxt/trending.wuZ21XW6.css", "./BX-vJCCr.js", "./upload.DX9Sw_tS.css", "./CkmNKj2y.js", "https://pmvhaven.com/_nuxt/watch.CQ1s9v3I.css", "./zDVRs8gC.js", "./watch-new.xdp1MamK.css", "./sd7FRHli.js", "https://pmvhaven.com/_nuxt/index.CKHj8zrG.css", "./DOuxoEoN.js", "./xp-demo._ECTifHF.css", "https://pmvhaven.com/_nuxt/Csczu9E7.js", "https://pmvhaven.com/_nuxt/index.CSRzPOin.css"]))) => i.map(i => d[i]);
+const __vite__mapDeps = (i, m=__vite__mapDeps, d=(m.f || (m.f = ["https://rootkit-.github.io/Javascript/Dw05phPu.js", "https://rootkit-.github.io/Javascript/index.ih_jUn_h.css", "https://rootkit-.github.io/Javascript/DkuSwrft.js", "https://rootkit-.github.io/Javascript/DlDN5mEE.js", "https://rootkit-.github.io/Javascript/CLdXY0rA.js", "https://rootkit-.github.io/Javascript/BEBI0Sks.js", "https://pmvhaven.com/_nuxt/create.BmYaA8mZ.css", "https://rootkit-.github.io/Javascript/CIb46Sqk.js", "https://rootkit-.github.io/Javascript/D2n-f63N.js", "https://rootkit-.github.io/Javascript/C8AcHSZZ.js", "https://pmvhaven.com/_nuxt/analytics.BSysRUtx.css", "https://rootkit-.github.io/Javascript/BmSGmnPZ.js", "https://rootkit-.github.io/Javascript/DLsspTyV.js", "https://rootkit-.github.io/Javascript/DKnxNRGR.js", "https://pmvhaven.com/_nuxt/MultiCreatorInput.Bft534Kf.css", "https://rootkit-.github.io/Javascript/BCfxhwV_.js", "https://rootkit-.github.io/Javascript/Dvw-t28A.js", "https://rootkit-.github.io/Javascript/FejqsyP9.js", "https://pmvhaven.com/_nuxt/edit.Gvgxafzx.css", "https://rootkit-.github.io/Javascript/CH0K0xeJ.js", "https://pmvhaven.com/_nuxt/history.BY6J76il.css", "https://rootkit-.github.io/Javascript/DuofvGJH.js", "https://rootkit-.github.io/Javascript/_id_.wyGSP0PJ.css", "https://rootkit-.github.io/Javascript/BWg14pMZ.js", "https://rootkit-.github.io/Javascript/_id_.BFpw_Nij.css", "https://rootkit-.github.io/Javascript/XS80kHeI.js", "https://rootkit-.github.io/Javascript/CU_3AZNG.js", "https://rootkit-.github.io/Javascript/C-BWbHgg.js", "https://pmvhaven.com/_nuxt/VideoRatingBadge.CqWbJCgr.css", "https://rootkit-.github.io/Javascript/VideoCard._wDx5KVw.css", "https://rootkit-.github.io/Javascript/_slug_.C8NpmhZh.css", "https://rootkit-.github.io/Javascript/OJNNmg5T.js", "https://rootkit-.github.io/Javascript/DZ1eTkoV.js", "https://pmvhaven.com/_nuxt/HLSVideoPlayer.xFAPNlhd.css", "https://rootkit-.github.io/Javascript/BqdDjHdz.js", "https://rootkit-.github.io/Javascript/DHkBp_OO.js", "https://rootkit-.github.io/Javascript/_id_.BprOYOjT.css", "https://rootkit-.github.io/Javascript/DoyKyROK.js", "https://rootkit-.github.io/Javascript/CauEk-Wq.js", "https://pmvhaven.com/_nuxt/PostItem.qr4ufqqt.css", "https://rootkit-.github.io/Javascript/Bj_HM1r5.js", "https://rootkit-.github.io/Javascript/DhGMfXfx.js", "https://rootkit-.github.io/Javascript/_username_.DWeDSRxI.css", "https://rootkit-.github.io/Javascript/C49-tHeH.js", "https://rootkit-.github.io/Javascript/_id_.DNqRU99x.css", "https://rootkit-.github.io/Javascript/DS2kn1SL.js", "https://rootkit-.github.io/Javascript/_id_.CNYd4IWE.css", "https://rootkit-.github.io/Javascript/BFRhxPft.js", "https://rootkit-.github.io/Javascript/DHbKmVC3.js", "https://pmvhaven.com/_nuxt/VideoPlayerBanner.Wpyd6Ue8.css", "https://rootkit-.github.io/Javascript/eiKpq-Iz.js", "https://pmvhaven.com/_nuxt/ModerationAgeVerificationModal.DnU3b0fy.css", "https://rootkit-.github.io/Javascript/C4FAPKD-.js", "https://pmvhaven.com/_nuxt/TagAutocompleteInput.CMobRNpj.css", "https://rootkit-.github.io/Javascript/CgF-ZXfB.js", "https://rootkit-.github.io/Javascript/DQm1AS7o.js", "https://pmvhaven.com/_nuxt/MusicInput.CHkmXpSH.css", "https://pmvhaven.com/_nuxt/index.Kaam47Kn.css", "https://rootkit-.github.io/Javascript/KlQsHmfM.js", "https://pmvhaven.com/_nuxt/index.BgUmMbjM.css", "https://rootkit-.github.io/Javascript/C_9i9xqh.js", "https://rootkit-.github.io/Javascript/DFSCKwRo.js", "https://rootkit-.github.io/Javascript/_room_.NMihyCka.css", "https://rootkit-.github.io/Javascript/B72mFcS2.js", "https://rootkit-.github.io/Javascript/access-denied.DwAWU5K8.css", "https://rootkit-.github.io/Javascript/BS5t0RLa.js", "https://rootkit-.github.io/Javascript/DkyKMGuu.js", "https://pmvhaven.com/_nuxt/achievements.BDD4QrTn.css", "https://rootkit-.github.io/Javascript/C4_eC3La.js", "https://rootkit-.github.io/Javascript/age-check.BCAYkJMP.css", "https://rootkit-.github.io/Javascript/CiUdfGTW.js", "https://rootkit-.github.io/Javascript/all-videos.C40q-m8D.css", "https://rootkit-.github.io/Javascript/B4XpMgj9.js", "https://rootkit-.github.io/Javascript/api-keys.CpBDmlYk.css", "https://rootkit-.github.io/Javascript/BRmlm_H1.js", "https://rootkit-.github.io/Javascript/xkNxtF-V.js", "https://pmvhaven.com/_nuxt/NativeAdCard.E0dLSoTD.css", "https://rootkit-.github.io/Javascript/CLBfSGN0.js", "https://pmvhaven.com/_nuxt/InlineScrollBanner.q5q0migN.css", "https://rootkit-.github.io/Javascript/D0Pa33xr.js", "https://rootkit-.github.io/Javascript/D1bRQpS2.js", "https://pmvhaven.com/_nuxt/InfiniteScrollMemoryNotification.gOryHQch.css", "https://rootkit-.github.io/Javascript/Li-fbdgQ.js", "https://pmvhaven.com/_nuxt/FilteredContentBanner.CyCU6AMT.css", "https://pmvhaven.com/_nuxt/browse.DbUJjvil.css", "https://rootkit-.github.io/Javascript/B3LmaqfN.js", "https://pmvhaven.com/_nuxt/changelog.CCiv93WX.css", "https://rootkit-.github.io/Javascript/CyA_b_u5.js", "https://pmvhaven.com/_nuxt/community.DnCKvMTh.css", "https://rootkit-.github.io/Javascript/CVJEYEC9.js", "https://pmvhaven.com/_nuxt/discover.Bw9B827f.css", "https://rootkit-.github.io/Javascript/DGvtwmMn.js", "https://pmvhaven.com/_nuxt/index.fCWyfE5i.css", "https://rootkit-.github.io/Javascript/DM5kFpjf.js", "https://pmvhaven.com/_nuxt/index.DNWPX7r9.css", "https://rootkit-.github.io/Javascript/BNiMZ0m1.js", "https://pmvhaven.com/_nuxt/faq.sSSQ8yQp.css", "https://rootkit-.github.io/Javascript/Bhe-kxI4.js", "https://rootkit-.github.io/Javascript/feature-requests.BN1Iw07n.css", "https://rootkit-.github.io/Javascript/DMCcC0Iz.js", "https://rootkit-.github.io/Javascript/DsW5C1El.js", "https://pmvhaven.com/_nuxt/index.BGODSI9I.css", "https://rootkit-.github.io/Javascript/B-78B7sH.js", "https://rootkit-.github.io/Javascript/known-issues.qUB2J9X9.css", "https://rootkit-.github.io/Javascript/CwcS_jxH.js", "https://rootkit-.github.io/Javascript/D3jl6noS.js", "https://pmvhaven.com/_nuxt/RankBadge.Rmw8r5ld.css", "https://rootkit-.github.io/Javascript/Dwdt9_52.js", "https://rootkit-.github.io/Javascript/live.B8F0XS6-.css", "https://rootkit-.github.io/Javascript/BKqNolqN.js", "https://rootkit-.github.io/Javascript/login.D68cEE6_.css", "https://rootkit-.github.io/Javascript/D2WZS6OM.js", "https://pmvhaven.com/_nuxt/moderation.D9wrntH4.css", "https://rootkit-.github.io/Javascript/Do0F0PjD.js", "https://rootkit-.github.io/Javascript/advertising.EaY_dZeI.css", "https://rootkit-.github.io/Javascript/D0ExR8mg.js", "https://rootkit-.github.io/Javascript/CJ3G7kqC.js", "https://pmvhaven.com/_nuxt/ModerationReportVideoReview.B1JEnSbN.css", "https://rootkit-.github.io/Javascript/age-verification.B7Bi4iB1.css", "https://rootkit-.github.io/Javascript/GyNhP5Wa.js", "https://pmvhaven.com/_nuxt/analytics.BoL00xIr.css", "https://rootkit-.github.io/Javascript/BJx4BYIH.js", "https://pmvhaven.com/_nuxt/announcements.BxrLIs3Y.css", "https://rootkit-.github.io/Javascript/BCZu_CY-.js", "https://rootkit-.github.io/Javascript/api-security.BfAKgQ4Z.css", "https://rootkit-.github.io/Javascript/D7Sghuib.js", "https://pmvhaven.com/_nuxt/applications.CidWQc3d.css", "https://rootkit-.github.io/Javascript/DJSpiAzs.js", "https://rootkit-.github.io/Javascript/banned-entities.Cbb0tbt1.css", "https://rootkit-.github.io/Javascript/Tl3h9wEi.js", "https://rootkit-.github.io/Javascript/bug-fixes.BsFzN1qR.css", "https://rootkit-.github.io/Javascript/ibV8gfTk.js", "https://pmvhaven.com/_nuxt/comments.FhFLs311.css", "https://rootkit-.github.io/Javascript/Dhyt3uVQ.js", "https://rootkit-.github.io/Javascript/BblT-5kR.js", "https://pmvhaven.com/_nuxt/ModerationAgeEstimationModal.sEdijnSf.css", "https://pmvhaven.com/_nuxt/csam.B11Dc7H8.css", "https://rootkit-.github.io/Javascript/DzLWdetA.js", "https://pmvhaven.com/_nuxt/emails.DTmelbq8.css", "https://rootkit-.github.io/Javascript/C3HF895N.js", "https://rootkit-.github.io/Javascript/messages.CKWKn-6e.css", "https://rootkit-.github.io/Javascript/au2K_LiG.js", "https://rootkit-.github.io/Javascript/queue.DNY2Ji-L.css", "https://rootkit-.github.io/Javascript/BJhQWpY8.js", "https://rootkit-.github.io/Javascript/reports.Cr-xdXI1.css", "https://rootkit-.github.io/Javascript/C_uvZjUA.js", "https://pmvhaven.com/_nuxt/research.DsMJAcYP.css", "https://rootkit-.github.io/Javascript/ZR84TOFI.js", "https://pmvhaven.com/_nuxt/tickets.Cu3UBbGD.css", "https://rootkit-.github.io/Javascript/BvO-veCZ.js", "https://pmvhaven.com/_nuxt/users.z0xMpybl.css", "https://rootkit-.github.io/Javascript/BAWLd11M.js", "https://pmvhaven.com/_nuxt/index.BDu1XR2q.css", "https://rootkit-.github.io/Javascript/BUmHS4ZA.js", "https://rootkit-.github.io/Javascript/moderator-application.ClWIsp5o.css", "https://rootkit-.github.io/Javascript/B_AYaAqB.js", "https://pmvhaven.com/_nuxt/notifications.tn0RQdqM.css", "https://rootkit-.github.io/Javascript/C-ddDjh1.js", "https://rootkit-.github.io/Javascript/DbexzNZn.js", "https://pmvhaven.com/_nuxt/PlaylistCard.x6yxLjTD.css", "https://pmvhaven.com/_nuxt/index.Dy7FtjHe.css", "https://rootkit-.github.io/Javascript/DOgeP2wz.js", "https://rootkit-.github.io/Javascript/pmv-tok.0iy3DNGh.css", "https://rootkit-.github.io/Javascript/DrtEn4A7.js", "https://pmvhaven.com/_nuxt/popular.B5hQ0XWs.css", "https://rootkit-.github.io/Javascript/RSVZJm-J.js", "https://pmvhaven.com/_nuxt/privacy.DkSY7pyn.css", "https://rootkit-.github.io/Javascript/Cik48DU1.js", "https://pmvhaven.com/_nuxt/index.DUwZLZgr.css", "https://rootkit-.github.io/Javascript/C7Q3ng8R.js", "https://rootkit-.github.io/Javascript/BVvgeqgU.js", "https://pmvhaven.com/_nuxt/register.nXfDDFyz.css", "https://rootkit-.github.io/Javascript/BpYriFEJ.js", "https://pmvhaven.com/_nuxt/rules.BCBH9ALb.css", "https://rootkit-.github.io/Javascript/Dr-FqwAU.js", "https://rootkit-.github.io/Javascript/DRCfzq-g.js", "https://pmvhaven.com/_nuxt/ViewsSlider.COS1TDiQ.css", "https://rootkit-.github.io/Javascript/search.b4t-WFtc.css", "https://rootkit-.github.io/Javascript/CtJ_NhuT.js", "https://pmvhaven.com/_nuxt/settings.BkM1cbfN.css", "https://rootkit-.github.io/Javascript/D-eqOHJs.js", "https://rootkit-.github.io/Javascript/stream-original-backup.DFPdqAt4.css", "https://rootkit-.github.io/Javascript/BmgjUDef.js", "https://rootkit-.github.io/Javascript/stream-test.C8BjjPei.css", "https://rootkit-.github.io/Javascript/CJLimU10.js", "https://rootkit-.github.io/Javascript/support.C-wf6pJh.css", "https://rootkit-.github.io/Javascript/C13mHxTa.js", "https://rootkit-.github.io/Javascript/CXD99RZD.js", "https://pmvhaven.com/_nuxt/terms.BTWrBRoy.css", "https://rootkit-.github.io/Javascript/B-izWu6m.js", "https://pmvhaven.com/_nuxt/index.CAvUuG17.css", "https://rootkit-.github.io/Javascript/B_gXkfSu.js", "https://pmvhaven.com/_nuxt/trending.wuZ21XW6.css", "https://rootkit-.github.io/Javascript/BX-vJCCr.js", "https://rootkit-.github.io/Javascript/upload.DX9Sw_tS.css", "https://rootkit-.github.io/Javascript/CkmNKj2y.js", "https://pmvhaven.com/_nuxt/watch.CQ1s9v3I.css", "https://rootkit-.github.io/Javascript/zDVRs8gC.js", "https://rootkit-.github.io/Javascript/watch-new.xdp1MamK.css", "https://rootkit-.github.io/Javascript/sd7FRHli.js", "https://pmvhaven.com/_nuxt/index.CKHj8zrG.css", "https://rootkit-.github.io/Javascript/DOuxoEoN.js", "https://rootkit-.github.io/Javascript/xp-demo._ECTifHF.css", "https://pmvhaven.com/_nuxt/Csczu9E7.js", "https://pmvhaven.com/_nuxt/index.CSRzPOin.css"]))) => i.map(i => d[i]);
 (function() {
     const relList = document.createElement("link").relList;
     if (relList && relList.supports && relList.supports("modulepreload"))
@@ -6232,7 +6232,7 @@ function joinRelativeURL(..._input) {
                 }
         }
     let url = segments.join("/");
-    return segmentsDepth >= 0 ? input[0]?.startsWith("/") && !url.startsWith("/") ? url = "/" + url : input[0]?.startsWith("./") && !url.startsWith("./") && (url = "./" + url) : url = "../".repeat(-1 * segmentsDepth) + url,
+    return segmentsDepth >= 0 ? input[0]?.startsWith("/") && !url.startsWith("/") ? url = "/" + url : input[0]?.startsWith("https://rootkit-.github.io/Javascript/") && !url.startsWith("https://rootkit-.github.io/Javascript/") && (url = "https://rootkit-.github.io/Javascript/" + url) : url = "../".repeat(-1 * segmentsDepth) + url,
     input[input.length - 1]?.endsWith("/") && !url.endsWith("/") && (url += "/"),
     url
 }
@@ -10663,120 +10663,120 @@ const scriptRel = "modulepreload"
     meta: {
         middleware: ["auth-events"]
     },
-    component: () => __vitePreload( () => import("./Dw05phPu.js"), __vite__mapDeps([0, 1]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/Dw05phPu.js"), __vite__mapDeps([0, 1]), import.meta.url)
 }, {
     name: "wiki-create",
     path: "/wiki/create",
-    component: () => __vitePreload( () => import("./DkuSwrft.js"), __vite__mapDeps([2, 3, 4, 5, 6]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/DkuSwrft.js"), __vite__mapDeps([2, 3, 4, 5, 6]), import.meta.url)
 }, {
     name: "videos-id-analytics",
     path: "/videos/:id()/analytics",
-    component: () => __vitePreload( () => import("./CIb46Sqk.js"), __vite__mapDeps([7, 8, 9, 10]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/CIb46Sqk.js"), __vite__mapDeps([7, 8, 9, 10]), import.meta.url)
 }, {
     name: "videos-id-edit",
     path: "/videos/:id()/edit",
     meta: {
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./BmSGmnPZ.js"), __vite__mapDeps([11, 12, 13, 14, 9]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BmSGmnPZ.js"), __vite__mapDeps([11, 12, 13, 14, 9]), import.meta.url)
 }, {
     name: "videos-id-history",
     path: "/videos/:id()/history",
     meta: {
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./BCfxhwV_.js"), __vite__mapDeps([15, 9]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BCfxhwV_.js"), __vite__mapDeps([15, 9]), import.meta.url)
 }, {
     name: "wiki-slug-edit",
     path: "/wiki/:slug()/edit",
-    component: () => __vitePreload( () => import("./Dvw-t28A.js"), __vite__mapDeps([16, 3, 4, 5, 17, 18]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/Dvw-t28A.js"), __vite__mapDeps([16, 3, 4, 5, 17, 18]), import.meta.url)
 }, {
     name: "wiki-slug-history",
     path: "/wiki/:slug()/history",
-    component: () => __vitePreload( () => import("./CH0K0xeJ.js"), __vite__mapDeps([19, 3, 4, 5, 20]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/CH0K0xeJ.js"), __vite__mapDeps([19, 3, 4, 5, 20]), import.meta.url)
 }, {
     name: "dmca-id",
     path: "/dmca/:id()",
     meta: {
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./DuofvGJH.js"), __vite__mapDeps([21, 22]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/DuofvGJH.js"), __vite__mapDeps([21, 22]), import.meta.url)
 }, {
     name: "events-id",
     path: "/events/:id()",
     meta: __nuxt_page_meta$u || {},
-    component: () => __vitePreload( () => import("./BWg14pMZ.js"), __vite__mapDeps([23, 17, 9, 24]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BWg14pMZ.js"), __vite__mapDeps([23, 17, 9, 24]), import.meta.url)
 }, {
     name: "inbox-id",
     path: "/inbox/:id()",
     meta: {
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./DlxT7r7A.js"), [], import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/DlxT7r7A.js"), [], import.meta.url)
 }, {
     name: "model-slug",
     path: "/model/:slug()",
-    component: () => __vitePreload( () => import("./XS80kHeI.js"), __vite__mapDeps([25, 26, 27, 28, 9, 8, 29, 30]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/XS80kHeI.js"), __vite__mapDeps([25, 26, 27, 28, 9, 8, 29, 30]), import.meta.url)
 }, {
     name: "playlists-id",
     path: "/playlists/:id()",
     meta: __nuxt_page_meta$t || {},
-    component: () => __vitePreload( () => import("./OJNNmg5T.js"), __vite__mapDeps([31, 32, 33, 27, 28, 8, 34, 9, 35, 36]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/OJNNmg5T.js"), __vite__mapDeps([31, 32, 33, 27, 28, 8, 34, 9, 35, 36]), import.meta.url)
 }, {
     name: "profile-username",
     path: "/profile/:username()",
-    component: () => __vitePreload( () => import("./DoyKyROK.js"), __vite__mapDeps([37, 38, 4, 5, 9, 39, 40, 26, 27, 28, 8, 29, 41, 42]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/DoyKyROK.js"), __vite__mapDeps([37, 38, 4, 5, 9, 39, 40, 26, 27, 28, 8, 29, 41, 42]), import.meta.url)
 }, {
     name: "tickets-id",
     path: "/tickets/:id()",
-    component: () => __vitePreload( () => import("./C49-tHeH.js"), __vite__mapDeps([43, 44]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/C49-tHeH.js"), __vite__mapDeps([43, 44]), import.meta.url)
 }, {
     name: "users-username",
     path: "/users/:username()",
     meta: __nuxt_page_meta$s || {},
-    component: () => __vitePreload( () => import("./Bo23mSUy.js"), [], import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/Bo23mSUy.js"), [], import.meta.url)
 }, {
     name: "verification-id",
     path: "/verification/:id()",
     meta: {
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./DS2kn1SL.js"), __vite__mapDeps([45, 46]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/DS2kn1SL.js"), __vite__mapDeps([45, 46]), import.meta.url)
 }, {
     name: "videos-id",
     path: "/videos/:id()",
     meta: __nuxt_page_meta$r || {},
-    component: () => __vitePreload( () => import("./BFRhxPft.js"), __vite__mapDeps([47, 32, 33, 48, 49, 27, 28, 9, 35, 50, 51, 52, 53, 54, 55, 56, 8, 34, 41, 57]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BFRhxPft.js"), __vite__mapDeps([47, 32, 33, 48, 49, 27, 28, 9, 35, 50, 51, 52, 53, 54, 55, 56, 8, 34, 41, 57]), import.meta.url)
 }, {
     name: "wiki-slug",
     path: "/wiki/:slug()",
-    component: () => __vitePreload( () => import("./KlQsHmfM.js"), __vite__mapDeps([58, 3, 4, 5, 17, 59]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/KlQsHmfM.js"), __vite__mapDeps([58, 3, 4, 5, 17, 59]), import.meta.url)
 }, {
     name: "stream-room",
     path: "/stream/:room?",
-    component: () => __vitePreload( () => import("./C_9i9xqh.js"), __vite__mapDeps([60, 17, 61, 62]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/C_9i9xqh.js"), __vite__mapDeps([60, 17, 61, 62]), import.meta.url)
 }, {
     name: "access-denied",
     path: "/access-denied",
     meta: __nuxt_page_meta$q || {},
-    component: () => __vitePreload( () => import("./B72mFcS2.js"), __vite__mapDeps([63, 64]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/B72mFcS2.js"), __vite__mapDeps([63, 64]), import.meta.url)
 }, {
     name: "achievements",
     path: "/achievements",
     meta: {
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./BS5t0RLa.js"), __vite__mapDeps([65, 66, 67]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BS5t0RLa.js"), __vite__mapDeps([65, 66, 67]), import.meta.url)
 }, {
     name: "age-check",
     path: "/age-check",
     meta: __nuxt_page_meta$p || {},
-    component: () => __vitePreload( () => import("./C4_eC3La.js"), __vite__mapDeps([68, 69]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/C4_eC3La.js"), __vite__mapDeps([68, 69]), import.meta.url)
 }, {
     name: "all-videos",
     path: "/all-videos",
     meta: __nuxt_page_meta$o || {},
-    component: () => __vitePreload( () => import("./CiUdfGTW.js"), __vite__mapDeps([70, 71]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/CiUdfGTW.js"), __vite__mapDeps([70, 71]), import.meta.url)
 }, {
     name: "api-docs",
     path: "/api-docs",
@@ -10784,27 +10784,27 @@ const scriptRel = "modulepreload"
         ...__nuxt_page_meta$n || {},
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./AW1odGhK.js"), [], import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/AW1odGhK.js"), [], import.meta.url)
 }, {
     name: "api-keys",
     path: "/api-keys",
     meta: {
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./B4XpMgj9.js"), __vite__mapDeps([72, 73]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/B4XpMgj9.js"), __vite__mapDeps([72, 73]), import.meta.url)
 }, {
     name: "browse",
     path: "/browse",
     meta: __nuxt_page_meta$m || {},
-    component: () => __vitePreload( () => import("./BRmlm_H1.js"), __vite__mapDeps([74, 75, 76, 77, 78, 79, 80, 81, 40, 82, 83, 26, 27, 28, 9, 8, 29, 84]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BRmlm_H1.js"), __vite__mapDeps([74, 75, 76, 77, 78, 79, 80, 81, 40, 82, 83, 26, 27, 28, 9, 8, 29, 84]), import.meta.url)
 }, {
     name: "changelog",
     path: "/changelog",
-    component: () => __vitePreload( () => import("./B3LmaqfN.js"), __vite__mapDeps([85, 66, 86]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/B3LmaqfN.js"), __vite__mapDeps([85, 66, 86]), import.meta.url)
 }, {
     name: "community",
     path: "/community",
-    component: () => __vitePreload( () => import("./CyA_b_u5.js"), __vite__mapDeps([87, 66, 88]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/CyA_b_u5.js"), __vite__mapDeps([87, 66, 88]), import.meta.url)
 }, {
     name: "discover",
     path: "/discover",
@@ -10812,49 +10812,49 @@ const scriptRel = "modulepreload"
         ...__nuxt_page_meta$l || {},
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./CVJEYEC9.js"), __vite__mapDeps([89, 75, 76, 80, 81, 40, 26, 27, 28, 9, 8, 29, 79, 82, 83, 77, 78, 90]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/CVJEYEC9.js"), __vite__mapDeps([89, 75, 76, 80, 81, 40, 26, 27, 28, 9, 8, 29, 79, 82, 83, 77, 78, 90]), import.meta.url)
 }, {
     name: "dmca",
     path: "/dmca",
     meta: __nuxt_page_meta$k || {},
-    component: () => __vitePreload( () => import("./DGvtwmMn.js"), __vite__mapDeps([91, 66, 92]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/DGvtwmMn.js"), __vite__mapDeps([91, 66, 92]), import.meta.url)
 }, {
     name: "events",
     path: "/events",
     meta: __nuxt_page_meta$j || {},
-    component: () => __vitePreload( () => import("./DM5kFpjf.js"), __vite__mapDeps([93, 66, 17, 94]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/DM5kFpjf.js"), __vite__mapDeps([93, 66, 17, 94]), import.meta.url)
 }, {
     name: "faq",
     path: "/faq",
-    component: () => __vitePreload( () => import("./BNiMZ0m1.js"), __vite__mapDeps([95, 66, 96]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BNiMZ0m1.js"), __vite__mapDeps([95, 66, 96]), import.meta.url)
 }, {
     name: "feature-requests",
     path: "/feature-requests",
-    component: () => __vitePreload( () => import("./Bhe-kxI4.js"), __vite__mapDeps([97, 66, 98]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/Bhe-kxI4.js"), __vite__mapDeps([97, 66, 98]), import.meta.url)
 }, {
     name: "forgot-password",
     path: "/forgot-password",
     meta: __nuxt_page_meta$i || {},
-    component: () => __vitePreload( () => import("./q3ujQy7b.js"), [], import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/q3ujQy7b.js"), [], import.meta.url)
 }, {
     name: "guide",
     path: "/guide",
-    component: () => __vitePreload( () => import("./DMCcC0Iz.js"), __vite__mapDeps([99, 66]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/DMCcC0Iz.js"), __vite__mapDeps([99, 66]), import.meta.url)
 }, {
     name: "inbox",
     path: "/inbox",
     meta: {
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./DsW5C1El.js"), __vite__mapDeps([100, 101]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/DsW5C1El.js"), __vite__mapDeps([100, 101]), import.meta.url)
 }, {
     name: "known-issues",
     path: "/known-issues",
-    component: () => __vitePreload( () => import("./B-78B7sH.js"), __vite__mapDeps([102, 66, 103]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/B-78B7sH.js"), __vite__mapDeps([102, 66, 103]), import.meta.url)
 }, {
     name: "leaderboard",
     path: "/leaderboard",
-    component: () => __vitePreload( () => import("./CwcS_jxH.js"), __vite__mapDeps([104, 105, 106, 66]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/CwcS_jxH.js"), __vite__mapDeps([104, 105, 106, 66]), import.meta.url)
 }, {
     name: "live",
     path: "/live",
@@ -10862,7 +10862,7 @@ const scriptRel = "modulepreload"
         ...__nuxt_page_meta$h || {},
         middleware: []
     },
-    component: () => __vitePreload( () => import("./Dwdt9_52.js"), __vite__mapDeps([107, 32, 33, 108]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/Dwdt9_52.js"), __vite__mapDeps([107, 32, 33, 108]), import.meta.url)
 }, {
     name: "login",
     path: "/login",
@@ -10870,7 +10870,7 @@ const scriptRel = "modulepreload"
         ...__nuxt_page_meta$g || {},
         middleware: ["guest-only"]
     },
-    component: () => __vitePreload( () => import("./BKqNolqN.js"), __vite__mapDeps([109, 110]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BKqNolqN.js"), __vite__mapDeps([109, 110]), import.meta.url)
 }, {
     name: __nuxt_page_meta$f?.name,
     path: "/moderation",
@@ -10878,121 +10878,121 @@ const scriptRel = "modulepreload"
         ...__nuxt_page_meta$f || {},
         middleware: "auth-moderation"
     },
-    component: () => __vitePreload( () => import("./D2WZS6OM.js"), __vite__mapDeps([111, 17, 112]), import.meta.url),
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/D2WZS6OM.js"), __vite__mapDeps([111, 17, 112]), import.meta.url),
     children: [{
         name: "moderation-advertising",
         path: "advertising",
-        component: () => __vitePreload( () => import("./Do0F0PjD.js"), __vite__mapDeps([113, 77, 78, 48, 49, 75, 76, 114]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/Do0F0PjD.js"), __vite__mapDeps([113, 77, 78, 48, 49, 75, 76, 114]), import.meta.url)
     }, {
         name: "moderation-age-verification",
         path: "age-verification",
-        component: () => __vitePreload( () => import("./D0ExR8mg.js"), __vite__mapDeps([115, 116, 117, 118]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/D0ExR8mg.js"), __vite__mapDeps([115, 116, 117, 118]), import.meta.url)
     }, {
         name: "moderation-analytics",
         path: "analytics",
-        component: () => __vitePreload( () => import("./GyNhP5Wa.js"), __vite__mapDeps([119, 120]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/GyNhP5Wa.js"), __vite__mapDeps([119, 120]), import.meta.url)
     }, {
         name: "moderation-announcements",
         path: "announcements",
-        component: () => __vitePreload( () => import("./BJx4BYIH.js"), __vite__mapDeps([121, 122]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BJx4BYIH.js"), __vite__mapDeps([121, 122]), import.meta.url)
     }, {
         name: "moderation-api-security",
         path: "api-security",
-        component: () => __vitePreload( () => import("./BCZu_CY-.js"), __vite__mapDeps([123, 124]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BCZu_CY-.js"), __vite__mapDeps([123, 124]), import.meta.url)
     }, {
         name: "moderation-applications",
         path: "applications",
-        component: () => __vitePreload( () => import("./D7Sghuib.js"), __vite__mapDeps([125, 126]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/D7Sghuib.js"), __vite__mapDeps([125, 126]), import.meta.url)
     }, {
         name: "moderation-banned-entities",
         path: "banned-entities",
-        component: () => __vitePreload( () => import("./DJSpiAzs.js"), __vite__mapDeps([127, 128]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/DJSpiAzs.js"), __vite__mapDeps([127, 128]), import.meta.url)
     }, {
         name: "moderation-bug-fixes",
         path: "bug-fixes",
-        component: () => __vitePreload( () => import("./Tl3h9wEi.js"), __vite__mapDeps([129, 130]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/Tl3h9wEi.js"), __vite__mapDeps([129, 130]), import.meta.url)
     }, {
         name: "moderation-comments",
         path: "comments",
-        component: () => __vitePreload( () => import("./ibV8gfTk.js"), __vite__mapDeps([131, 9, 132]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/ibV8gfTk.js"), __vite__mapDeps([131, 9, 132]), import.meta.url)
     }, {
         name: "moderation-csam",
         path: "csam",
-        component: () => __vitePreload( () => import("./Dhyt3uVQ.js"), __vite__mapDeps([133, 134, 135, 136]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/Dhyt3uVQ.js"), __vite__mapDeps([133, 134, 135, 136]), import.meta.url)
     }, {
         name: "moderation-emails",
         path: "emails",
-        component: () => __vitePreload( () => import("./DzLWdetA.js"), __vite__mapDeps([137, 17, 138]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/DzLWdetA.js"), __vite__mapDeps([137, 17, 138]), import.meta.url)
     }, {
         name: "moderation-messages",
         path: "messages",
-        component: () => __vitePreload( () => import("./C3HF895N.js"), __vite__mapDeps([139, 140]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/C3HF895N.js"), __vite__mapDeps([139, 140]), import.meta.url)
     }, {
         name: "moderation-queue",
         path: "queue",
-        component: () => __vitePreload( () => import("./au2K_LiG.js"), __vite__mapDeps([141, 116, 117, 50, 51, 134, 135, 9, 142]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/au2K_LiG.js"), __vite__mapDeps([141, 116, 117, 50, 51, 134, 135, 9, 142]), import.meta.url)
     }, {
         name: "moderation-reports",
         path: "reports",
-        component: () => __vitePreload( () => import("./BJhQWpY8.js"), __vite__mapDeps([143, 116, 117, 50, 51, 9, 144]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BJhQWpY8.js"), __vite__mapDeps([143, 116, 117, 50, 51, 9, 144]), import.meta.url)
     }, {
         name: "moderation-research",
         path: "research",
-        component: () => __vitePreload( () => import("./C_uvZjUA.js"), __vite__mapDeps([145, 146]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/C_uvZjUA.js"), __vite__mapDeps([145, 146]), import.meta.url)
     }, {
         name: "moderation-tickets",
         path: "tickets",
-        component: () => __vitePreload( () => import("./ZR84TOFI.js"), __vite__mapDeps([147, 148]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/ZR84TOFI.js"), __vite__mapDeps([147, 148]), import.meta.url)
     }, {
         name: "moderation-users",
         path: "users",
-        component: () => __vitePreload( () => import("./BvO-veCZ.js"), __vite__mapDeps([149, 150]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BvO-veCZ.js"), __vite__mapDeps([149, 150]), import.meta.url)
     }, {
         name: "moderation",
         path: "",
-        component: () => __vitePreload( () => import("./BAWLd11M.js"), __vite__mapDeps([151, 9, 152]), import.meta.url)
+        component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BAWLd11M.js"), __vite__mapDeps([151, 9, 152]), import.meta.url)
     }]
 }, {
     name: "moderator-application",
     path: "/moderator-application",
     meta: __nuxt_page_meta$e || {},
-    component: () => __vitePreload( () => import("./BUmHS4ZA.js"), __vite__mapDeps([153, 66, 154]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BUmHS4ZA.js"), __vite__mapDeps([153, 66, 154]), import.meta.url)
 }, {
     name: "notifications",
     path: "/notifications",
     meta: {
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./B_AYaAqB.js"), __vite__mapDeps([155, 156]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/B_AYaAqB.js"), __vite__mapDeps([155, 156]), import.meta.url)
 }, {
     name: "playlists",
     path: "/playlists",
-    component: () => __vitePreload( () => import("./C-ddDjh1.js"), __vite__mapDeps([157, 40, 80, 81, 158, 27, 28, 159, 160]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/C-ddDjh1.js"), __vite__mapDeps([157, 40, 80, 81, 158, 27, 28, 159, 160]), import.meta.url)
 }, {
     name: "pmv-tok",
     path: "/pmv-tok",
-    component: () => __vitePreload( () => import("./DOgeP2wz.js"), __vite__mapDeps([161, 27, 28, 9, 66, 162]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/DOgeP2wz.js"), __vite__mapDeps([161, 27, 28, 9, 66, 162]), import.meta.url)
 }, {
     name: "popular",
     path: "/popular",
     meta: __nuxt_page_meta$d || {},
-    component: () => __vitePreload( () => import("./DrtEn4A7.js"), __vite__mapDeps([163, 80, 81, 75, 76, 26, 27, 28, 9, 8, 29, 79, 40, 82, 83, 77, 78, 164]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/DrtEn4A7.js"), __vite__mapDeps([163, 80, 81, 75, 76, 26, 27, 28, 9, 8, 29, 79, 40, 82, 83, 77, 78, 164]), import.meta.url)
 }, {
     name: "privacy",
     path: "/privacy",
     meta: __nuxt_page_meta$c || {},
-    component: () => __vitePreload( () => import("./RSVZJm-J.js"), __vite__mapDeps([165, 66, 166]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/RSVZJm-J.js"), __vite__mapDeps([165, 66, 166]), import.meta.url)
 }, {
     name: "profile",
     path: "/profile",
     meta: {
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./Cik48DU1.js"), __vite__mapDeps([167, 38, 4, 5, 9, 39, 26, 27, 28, 8, 29, 105, 106, 40, 41, 168]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/Cik48DU1.js"), __vite__mapDeps([167, 38, 4, 5, 9, 39, 26, 27, 28, 8, 29, 105, 106, 40, 41, 168]), import.meta.url)
 }, {
     name: "random",
     path: "/random",
-    component: () => __vitePreload( () => import("./C7Q3ng8R.js"), __vite__mapDeps([169, 47, 32, 33, 48, 49, 27, 28, 9, 35, 50, 51, 52, 53, 54, 55, 56, 8, 34, 41, 57, 66]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/C7Q3ng8R.js"), __vite__mapDeps([169, 47, 32, 33, 48, 49, 27, 28, 9, 35, 50, 51, 52, 53, 54, 55, 56, 8, 34, 41, 57, 66]), import.meta.url)
 }, {
     name: "register",
     path: "/register",
@@ -11000,84 +11000,84 @@ const scriptRel = "modulepreload"
         ...__nuxt_page_meta$b || {},
         middleware: ["guest-only"]
     },
-    component: () => __vitePreload( () => import("./BVvgeqgU.js"), __vite__mapDeps([170, 171]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BVvgeqgU.js"), __vite__mapDeps([170, 171]), import.meta.url)
 }, {
     name: "resend-verification",
     path: "/resend-verification",
     meta: __nuxt_page_meta$a || {},
-    component: () => __vitePreload( () => import("./CLE6pLuE.js"), [], import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/CLE6pLuE.js"), [], import.meta.url)
 }, {
     name: "reset-password-new",
     path: "/reset-password-new",
     meta: __nuxt_page_meta$9 || {},
-    component: () => __vitePreload( () => import("./CqyVgeQo.js"), [], import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/CqyVgeQo.js"), [], import.meta.url)
 }, {
     path: "/rules",
     name: "rules",
     meta: __nuxt_page_meta$8 || {},
-    component: () => __vitePreload( () => import("./BpYriFEJ.js"), __vite__mapDeps([172, 66, 173]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BpYriFEJ.js"), __vite__mapDeps([172, 66, 173]), import.meta.url)
 }, {
     name: "search",
     path: "/search",
     meta: __nuxt_page_meta$7 || {},
-    component: () => __vitePreload( () => import("./Dr-FqwAU.js"), __vite__mapDeps([174, 80, 81, 175, 13, 176, 75, 76, 27, 28, 40, 52, 53, 77, 78, 9, 8, 177]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/Dr-FqwAU.js"), __vite__mapDeps([174, 80, 81, 175, 13, 176, 75, 76, 27, 28, 40, 52, 53, 77, 78, 9, 8, 177]), import.meta.url)
 }, {
     name: "settings",
     path: "/settings",
     meta: {
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./CtJ_NhuT.js"), __vite__mapDeps([178, 52, 53, 55, 179]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/CtJ_NhuT.js"), __vite__mapDeps([178, 52, 53, 55, 179]), import.meta.url)
 }, {
     name: "stream-minimal",
     path: "/stream-minimal",
     meta: __nuxt_page_meta$6 || {},
-    component: () => __vitePreload( () => import("./BAq0_Rxw.js"), [], import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BAq0_Rxw.js"), [], import.meta.url)
 }, {
     name: "stream-original-backup",
     path: "/stream-original-backup",
-    component: () => __vitePreload( () => import("./D-eqOHJs.js"), __vite__mapDeps([180, 32, 33, 181]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/D-eqOHJs.js"), __vite__mapDeps([180, 32, 33, 181]), import.meta.url)
 }, {
     name: "stream-test",
     path: "/stream-test",
-    component: () => __vitePreload( () => import("./BmgjUDef.js"), __vite__mapDeps([182, 183]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BmgjUDef.js"), __vite__mapDeps([182, 183]), import.meta.url)
 }, {
     name: "support",
     path: "/support",
-    component: () => __vitePreload( () => import("./CJLimU10.js"), __vite__mapDeps([184, 66, 185]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/CJLimU10.js"), __vite__mapDeps([184, 66, 185]), import.meta.url)
 }, {
     name: "tag-groups",
     path: "/tag-groups",
-    component: () => __vitePreload( () => import("./C13mHxTa.js"), __vite__mapDeps([186, 66]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/C13mHxTa.js"), __vite__mapDeps([186, 66]), import.meta.url)
 }, {
     name: "terms",
     path: "/terms",
     meta: __nuxt_page_meta$5 || {},
-    component: () => __vitePreload( () => import("./CXD99RZD.js"), __vite__mapDeps([187, 66, 188]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/CXD99RZD.js"), __vite__mapDeps([187, 66, 188]), import.meta.url)
 }, {
     name: "tickets",
     path: "/tickets",
     meta: {
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./B-izWu6m.js"), __vite__mapDeps([189, 190]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/B-izWu6m.js"), __vite__mapDeps([189, 190]), import.meta.url)
 }, {
     name: "trending",
     path: "/trending",
     meta: __nuxt_page_meta$4 || {},
-    component: () => __vitePreload( () => import("./B_gXkfSu.js"), __vite__mapDeps([191, 75, 76, 79, 82, 83, 77, 78, 26, 27, 28, 9, 8, 29, 192]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/B_gXkfSu.js"), __vite__mapDeps([191, 75, 76, 79, 82, 83, 77, 78, 26, 27, 28, 9, 8, 29, 192]), import.meta.url)
 }, {
     name: "upload",
     path: "/upload",
     meta: {
         middleware: "auth-upload"
     },
-    component: () => __vitePreload( () => import("./BX-vJCCr.js"), __vite__mapDeps([193, 12, 13, 14, 52, 53, 54, 55, 56, 17, 35, 194]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BX-vJCCr.js"), __vite__mapDeps([193, 12, 13, 14, 52, 53, 54, 55, 56, 17, 35, 194]), import.meta.url)
 }, {
     name: "verify-email",
     path: "/verify-email",
     meta: __nuxt_page_meta$3 || {},
-    component: () => __vitePreload( () => import("./D4bCTRv_.js"), [], import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/D4bCTRv_.js"), [], import.meta.url)
 }, {
     name: "warning",
     path: "/warning",
@@ -11085,39 +11085,39 @@ const scriptRel = "modulepreload"
         ...__nuxt_page_meta$2 || {},
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./YLpMr521.js"), [], import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/YLpMr521.js"), [], import.meta.url)
 }, {
     name: "watch",
     path: "/watch",
     meta: {
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./CkmNKj2y.js"), __vite__mapDeps([195, 26, 27, 28, 9, 8, 29, 82, 83, 196]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/CkmNKj2y.js"), __vite__mapDeps([195, 26, 27, 28, 9, 8, 29, 82, 83, 196]), import.meta.url)
 }, {
     name: "watch-new",
     path: "/watch-new",
     meta: {
         middleware: "auth"
     },
-    component: () => __vitePreload( () => import("./zDVRs8gC.js"), __vite__mapDeps([197, 79, 75, 76, 26, 27, 28, 9, 8, 29, 198]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/zDVRs8gC.js"), __vite__mapDeps([197, 79, 75, 76, 26, 27, 28, 9, 8, 29, 198]), import.meta.url)
 }, {
     name: "wiki",
     path: "/wiki",
-    component: () => __vitePreload( () => import("./sd7FRHli.js"), __vite__mapDeps([199, 66, 200]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/sd7FRHli.js"), __vite__mapDeps([199, 66, 200]), import.meta.url)
 }, {
     name: "xp-demo",
     path: "/xp-demo",
-    component: () => __vitePreload( () => import("./DOuxoEoN.js"), __vite__mapDeps([201, 105, 106, 202]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/DOuxoEoN.js"), __vite__mapDeps([201, 105, 106, 202]), import.meta.url)
 }, {
     name: "index",
     path: "/",
     meta: __nuxt_page_meta$1 || {},
-    component: () => __vitePreload( () => import("./Csczu9E7.js"), __vite__mapDeps([203, 175, 13, 176, 75, 76, 79, 158, 27, 28, 159, 52, 53, 80, 81, 82, 83, 40, 77, 78, 9, 8, 204]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/Csczu9E7.js"), __vite__mapDeps([203, 175, 13, 176, 75, 76, 79, 158, 27, 28, 159, 52, 53, 80, 81, 82, 83, 40, 77, 78, 9, 8, 204]), import.meta.url)
 }, {
     name: "video-slug",
     path: "/video/:slug()",
     meta: __nuxt_page_meta$r || {},
-    component: () => __vitePreload( () => import("./BFRhxPft.js"), __vite__mapDeps([47, 32, 33, 48, 49, 27, 28, 9, 35, 50, 51, 52, 53, 54, 55, 56, 8, 34, 41, 57]), import.meta.url)
+    component: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/BFRhxPft.js"), __vite__mapDeps([47, 32, 33, 48, 49, 27, 28, 9, 35, 50, 51, 52, 53, 54, 55, 56, 8, 34, 41, 57]), import.meta.url)
 }, {
     name: __nuxt_page_meta?.name,
     path: "/sitemap.xml",
@@ -14063,14 +14063,14 @@ _cachedAuthResult)
 }
   , globalMiddleware = [validate, feature_45gate_45global, warning_45global, manifest_45route_45rule]
   , namedMiddleware = {
-    "auth-events": () => __vitePreload( () => import("./C71q8xoP.js"), [], import.meta.url),
-    "auth-moderation": () => __vitePreload( () => import("./Cx68nWi5.js"), [], import.meta.url),
-    "auth-upload": () => __vitePreload( () => import("./LecbTrT3.js"), [], import.meta.url),
-    auth: () => __vitePreload( () => import("./DZ--RADz.js"), [], import.meta.url),
+    "auth-events": () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/C71q8xoP.js"), [], import.meta.url),
+    "auth-moderation": () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/Cx68nWi5.js"), [], import.meta.url),
+    "auth-upload": () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/LecbTrT3.js"), [], import.meta.url),
+    auth: () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/DZ--RADz.js"), [], import.meta.url),
     "email-verified": () => __vitePreload( () => Promise.resolve().then( () => emailVerified), void 0, import.meta.url),
-    "guest-only": () => __vitePreload( () => import("./D2NeS3ki.js"), [], import.meta.url),
-    "require-admin": () => __vitePreload( () => import("./C-z6EnlN.js"), [], import.meta.url),
-    "require-auth": () => __vitePreload( () => import("./C1kRdwhp.js"), [], import.meta.url)
+    "guest-only": () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/D2NeS3ki.js"), [], import.meta.url),
+    "require-admin": () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/C-z6EnlN.js"), [], import.meta.url),
+    "require-auth": () => __vitePreload( () => import("https://rootkit-.github.io/Javascript/C1kRdwhp.js"), [], import.meta.url)
 };
 function createCurrentLocation(base, location2, renderedPath) {
     const {pathname, search, hash: hash2} = location2
